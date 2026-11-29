@@ -234,7 +234,7 @@ function App() {
       <Router>
         <div className="one-line">
           <img className="logo" src=".\Screenshot (1053).png" alt="MWS Logo"></img>
-          <h2>Max's Weather Service Newport Beach CA</h2>
+          <h2>Max's Weather Service  - Newport Beach, California</h2>
           
         </div>
         
