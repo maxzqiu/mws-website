@@ -238,7 +238,7 @@ function App() {
           
         </div>
         
-        <h4>Welcome to our website! </h4>
+        <h4>Welcome to my website! </h4>
         
         <br></br>
         <NavBar  />
