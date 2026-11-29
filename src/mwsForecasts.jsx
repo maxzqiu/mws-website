@@ -213,10 +213,15 @@ function MWSForecasts({specific}) {
     <div>
       <label className="forecast-select-field" htmlFor="location-selection">Location: </label>
       <select className="forecast-select-field" id="location-selection" value={location} onChange={(e) => setLocation(e.target.value)}>
-        {Object.keys(data).map((i, key) => (
+        {Object.keys(data).map((i, key) => {
+          if (i=="Maple Plain"){
+            return;
+          }
+          
+          return (
           
           <option key={key} value={i}>{i}</option>
-        ))}
+        )})}
       </select>
 
       <br></br>

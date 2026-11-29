@@ -721,7 +721,7 @@ function Forecasts({ products, locations, units, area }){
         </div>
         <br></br>
         <div className="info-box">
-          <p>DAY 1-7 FORECASTS</p>
+          
           <p>ISSUED {update} UTC</p>
         </div>
         

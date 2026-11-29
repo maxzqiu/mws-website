@@ -79,7 +79,7 @@ export function WeatherReports(){
   return (
     <>
       <h2>Latest MWS Weather Report</h2>
-      <h4><Link to="/weather-reports/minnesota">Click here to see Minnesota weather reports! </Link></h4>
+      {/*<h4><Link to="/weather-reports/minnesota">Click here to see Minnesota weather reports! </Link></h4>*/}
       <p>Note: Please double check the date to make sure you are not viewing an outdated presentation! </p>
       <p>This display may not work on mobile phones. A laptop or desktop computer is recommended.</p>
       <embed
@@ -116,11 +116,17 @@ export function About(){
   return (
     <>
       <h3>About MWS</h3>
-      <p className="about">Max's Weather Service is a weather office that delivers forecasts for Orange and Los Angeles Counties. 
-        Our products include forecast discussions, text forecasts, and advisories during severe weather, all of which are available on email. 
-        You can see our automated forecasts and observations at the links provided in the Home page. 
+      <p className="about">Max's Weather Service delivers weather forecasts and written forecast discussions for a portion of 
+        Southern California, including Orange and Los Angeles Counties. 
+
+        
       </p>
-      <p className="about">Questions? Email us and we will get back to you as soon as possible!  </p>
+      <p className="about">Beware! MWS Forecasts are not official should not be used to make decisions regarding the protection of life or property. 
+        Also, MWS Forecasts are created using a blend of weather models from the National Oceanic Atmospheric Administration (NOAA) and European Centre for Medium Range Weather Forecasts (ECMWF).
+
+
+      </p>
+      <p className="about">Questions? Email me and I will get back to you as soon as possible!  </p>
     </>
   )
 }
@@ -252,7 +258,7 @@ function App() {
           <Route path="/forecasts/detailed-forecasts" element={
             <>
               
-              <button className="go-to-marine"><Link to="/forecasts/detailed-forecasts/marine">Click here for marine forecasts.</Link></button>
+              <button className="go-to-marine"><Link to="/forecasts/detailed-forecasts/marine">Click here for NWS marine forecasts. </Link></button>
               <h2>MWS Detailed Forecasts</h2>
               <MWSForecasts specific={null} />
               {/*<Forecasts products={PRODUCTS} locations={LOCATIONS} units={UNITS} area="land" />*/}
@@ -291,6 +297,7 @@ function App() {
           element={
             <>
             <h2>National Weather Service Detailed Marine Forecasts</h2>
+            <p>More information can be found in the Marine section of the MWS Forecast Discussion. </p>
               <Forecasts products={MARINEPRODUCTS} locations={MARINELOCATIONS} units={UNITS} area={"marine"} />
             </>}></Route>
           <Route path="/info/wet_bulb_globe_temp" element={
