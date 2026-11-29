@@ -40,6 +40,7 @@ function ForecastDiscussion(){
                     <div className="forecast-discussion">
                         <h4>Forecaster's Discussion</h4>
                         <p>Last issued: {(new Date(data.time[0].time)).toLocaleString('en-US', {
+                        timeZone: 'America/Los_Angeles',
                         weekday: 'short',
                         month: 'short',
                         day: 'numeric',
@@ -47,7 +48,7 @@ function ForecastDiscussion(){
                         hour: 'numeric',
                         minute: '2-digit',
                         hour12: true
-                        }).replace(/,/g, '')}</p>
+                        }).replace(/,/g, '')+" Local Time (Pacific) "}</p>
                         <div className="forecast-discussion-text-box">
                             <div></div>
                                 <p className="forecast-discussion-text"><strong>Next 5 Days: </strong>{data["shortterm"][0]["shortterm"]}</p>

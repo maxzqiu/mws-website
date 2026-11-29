@@ -50,6 +50,7 @@ function Synopsis(){
                     
                     <div>
                         <p>Last issued {new Date(parseInt((data.time[0].time))).toLocaleString('en-US', {
+                        timeZone: 'America/Los_Angeles',
                         weekday: 'short',
                         month: 'short',
                         day: 'numeric',
@@ -57,7 +58,7 @@ function Synopsis(){
                         hour: 'numeric',
                         minute: '2-digit',
                         hour12: true
-                        }).replace(/,/g, '')}</p>
+                        }).replace(/,/g, '')+" Local Time (Pacific) "}</p>
                     
                     <div className="synopsis-text-box">
                        
