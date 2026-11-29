@@ -49,7 +49,15 @@ function Synopsis(){
                     
                     
                     <div>
-                        <p>Last issued {new Date(parseInt((data.time[0].time))).toString()}</p>
+                        <p>Last issued {new Date(parseInt((data.time[0].time))).toLocaleString('en-US', {
+                        weekday: 'short',
+                        month: 'short',
+                        day: 'numeric',
+                        year: 'numeric',
+                        hour: 'numeric',
+                        minute: '2-digit',
+                        hour12: true
+                        }).replace(/,/g, '')}</p>
                     
                     <div className="synopsis-text-box">
                        

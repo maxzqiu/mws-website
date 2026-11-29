@@ -185,10 +185,12 @@ function BriefingPage(){
                   setLocation(e.target.value)
                   
                   }}>
-                {Object.keys(data).map((i, key) => (
-                  
-                <option key={key} value={i}>{i}</option>
-                ))}
+                {Object.keys(data).map((i, key) => {
+                  if (i=="Maple Plain"){
+                    return;
+                  }
+                return (<option key={key} value={i}>{i}</option>
+                )})}
                 </select>
             </div>
             <div>

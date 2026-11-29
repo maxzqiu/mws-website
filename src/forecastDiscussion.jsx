@@ -39,7 +39,15 @@ function ForecastDiscussion(){
                 <>
                     <div className="forecast-discussion">
                         <h4>Forecaster's Discussion</h4>
-                        <p>Updated: {(new Date(data.time[0].time)).toString()}</p>
+                        <p>Last issued: {(new Date(data.time[0].time)).toLocaleString('en-US', {
+                        weekday: 'short',
+                        month: 'short',
+                        day: 'numeric',
+                        year: 'numeric',
+                        hour: 'numeric',
+                        minute: '2-digit',
+                        hour12: true
+                        }).replace(/,/g, '')}</p>
                         <div className="forecast-discussion-text-box">
                             <div></div>
                                 <p className="forecast-discussion-text"><strong>Next 5 Days: </strong>{data["shortterm"][0]["shortterm"]}</p>
