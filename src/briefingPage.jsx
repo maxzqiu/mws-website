@@ -53,11 +53,11 @@ function HazardHeadlines({location_data}){
           hazardList.push("EXTREME FLOODING")
         }
       }else if (hazard_product=="windSpeed"){
-          if (highest_values[hazard_product]>=25){
+          if (parseInt(highest_values[hazard_product])>=25){
           hazardList.push("HIGH WIND")
         }
       }else if (hazard_product=="windGust"){
-          if (highest_values[hazard_product]>=55){
+          if (parseInt(highest_values[hazard_product])>=55){
           hazardList.push("HIGH WIND")
         }
       }else if (hazard_product=="denseFog"){
