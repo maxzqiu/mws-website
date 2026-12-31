@@ -53,11 +53,11 @@ function HazardHeadlines({location_data}){
           hazardList.push("EXTREME FLOODING")
         }
       }else if (hazard_product=="windSpeed"){
-          if (parseInt(highest_values[hazard_product])>=25){
+          if (highest_values[hazard_product]>=25){
           hazardList.push("HIGH WIND")
         }
       }else if (hazard_product=="windGust"){
-          if (parseInt(highest_values[hazard_product])>=55){
+          if (highest_values[hazard_product]>=55){
           hazardList.push("HIGH WIND")
         }
       }else if (hazard_product=="denseFog"){
@@ -154,7 +154,8 @@ function BriefingPage(){
     }
     return (
         <div className="briefing-page-body">
-            <h2>MWS SITUATION OVERVIEW</h2>
+            <h2 className="active-severe-weather">MWS ACTIVE SEVERE WEATHER EVENT -- UPDATES ARE POSTED HERE</h2>
+            <h5>MWS Synopsis is replaced by updates during an active severe weather event. </h5>
 
             <div className="briefing-page-synopsis-and-time-container">
               <Synopsis />
