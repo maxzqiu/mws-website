@@ -44,7 +44,7 @@ function Synopsis(){
                 <div className="synopsis">
                     
                     <div className="synopsis-container-header">
-                        <h4>DAILY SYNOPSIS</h4>
+                        <h4>SEVERE WEATHER UPDATES</h4>
                     </div>
                     
                     
